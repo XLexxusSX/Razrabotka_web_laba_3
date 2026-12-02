@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Связаться со мной</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="contact-page">
+    <header>
+      <h1>Связаться со мной</h1>
+      <p><a href="vizitka.html">Вернуться на страницу-визитку</a></p>
+    </header>
+    <hr />
+
+    <main>
+      <form action="#" method="get">
+        <p>
+          <label for="surname">Фамилия:</label><br />
+          <input type="text" id="surname" autocomplete="family-name" required />
+        </p>
+
+        <p>
+          <label for="firstname">Имя:</label><br />
+          <input
+            type="text"
+            id="firstname"
+            autocomplete="given-name"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="email">Электронная почта:</label><br />
+          <input type="email" id="email" autocomplete="email" required />
+        </p>
+
+        <p>
+          <label for="phone">Номер телефона:</label><br />
+          <input type="tel" id="phone" autocomplete="tel" required />
+        </p>
+
+        <fieldset>
+          <legend>Согласие на обработку персональных данных</legend>
+
+          <input type="radio" id="yes" name="consent" value="yes" required />
+          <label for="yes">Согласен</label>
+
+          <input type="radio" id="no" name="consent" value="no" checked />
+          <label for="no">Не согласен</label>
+        </fieldset>
+
+        <p>
+          <button type="submit">Отправить</button>
+        </p>
+      </form>
+    </main>
+
+    <hr />
+    <footer>
+      <p>Таблицы и формы на HTML.</p>
+    </footer>
+  </body>
+</html>
